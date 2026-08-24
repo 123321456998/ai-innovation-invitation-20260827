@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: '党建引领·数智赋能 AI创新竞赛邀请函',
     description: '2026年8月27日 9:30，免税大厦38楼会议室',
-    images: ['/invitation.png'],
+    images: ['/invitation-fast.jpg'],
   },
 };
 
